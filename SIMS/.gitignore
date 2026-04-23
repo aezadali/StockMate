@@ -1,0 +1,50 @@
+# Build and object directories
+bin/
+obj/
+
+# User-specific files
+*.csproj.user
+*.sln.user
+
+# Configuration files with secrets (IMPORTANT - Never commit!)
+appsettings.json
+appsettings.*.json
+!appsettings.example.json
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+SIMS_DB.sqlite
+
+# IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+build_log.txt
+build_log_*.txt
+*.log
+
+# Local environment
+local-settings.json
+
+# Node modules (if using any Node tooling)
+node_modules/
+
+# Package management
+.nuget/
+packages/
+
+# ReSharper
+.idea/
+riderModule.iml
+
+# PublishProfiles
+PublishProfiles/
